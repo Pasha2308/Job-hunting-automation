@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+sqlmodel
+pydantic
+python-dotenv
+httpx
+google-genai
+playwright
+beautifulsoup4
+sse-starlette
